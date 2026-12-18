@@ -93,6 +93,19 @@
       "summary": "We have developed an approach for deriving compact tree-like optimality proofs for constrained shortest path problems. Our approach has been able to derive proofs comparable in width with the MIP proofs, and consistenly narrower proofs for some instance classes."
     }
   ],
+  "projects": [
+    {
+      "name": "scut",
+      "description": "Open-source tool that turns a TOML description of a computational experiment into Slurm job arrays, with quota-aware submission, structured per-run event logs, local runs, alerts and safeguards against confounded or overwritten runs.",
+      "highlights": [
+        "Python, Slurm, systemd",
+        "v0.8.0 on PyPI as scut-cli, with documentation on Read the Docs",
+        "Used on DelftBlue (TU Delft) and Monash M3"
+      ],
+      "startDate": "2026",
+      "url": "https://www.ksidorov.com/scut/"
+    }
+  ],
   "languages": [
     {
       "language": "English",
